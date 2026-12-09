@@ -9,7 +9,7 @@ const Layout = ({ children }: LayoutProps) => {
     return (
         <>
             <Header/>
-            <div className="container mx-auto min-h- pt-24[95vh]">{children}</div>
+            <div className="container mx-auto min-h-[95vh] pt-24">{children}</div>
             <Footer/>
         </>
     )

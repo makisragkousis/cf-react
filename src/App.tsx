@@ -14,6 +14,13 @@ import CounterWithMoreStates from "@/components/CounterWithMoreStates.tsx";
 import CounterAdvanced from "@/components/CounterAdvanced.tsx";
 import NameChanger from "@/components/NameChanger.tsx";
 import StateWithArray from "@/components/StateWithArray.tsx";
+import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
+import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
+import Timer from "@/components/Timer.tsx";
+import CountDown from "@/components/CountDown.tsx";
+import OnlineStatus from "@/components/OnlineStatus.tsx";
+import AutoRedirect from "@/components/AutoRedirect.tsx";
+import WindowsSize from "@/components/WindowsSize.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -48,16 +55,26 @@ function App() {
                 {/*</Card>*/}
                 {/*<UserList/>*/}
 
-                <Card title="">
-                    {/*<CounterWithoutState/>*/}
-                    {/*<FunctionalComponentWithState/>*/}
-                    {/*<ClassComponentWithState/>*/}
-                    {/*<Counter/>*/}
-                    {/*<CounterWithMoreStates/>*/}
-                    {/*<CounterAdvanced/>*/}
-                    {/*<NameChanger/>*/}
-                    <StateWithArray/>
-                </Card>
+                {/*<Card title="">*/}
+                {/*<CounterWithoutState/>*/}
+                {/*<FunctionalComponentWithState/>*/}
+                {/*<ClassComponentWithState/>*/}
+                {/*<Counter/>*/}
+                {/*<CounterWithMoreStates/>*/}
+                {/*<CounterAdvanced/>*/}
+                {/*<NameChanger/>*/}
+                {/*<StateWithArray/>*/}
+                {/*<CounterAdvancedWithCustomHook/>*/}
+                {/*<NameChangerWithEffect/>*/}
+                {/*<Timer/>*/}
+                {/*<CountDown/>*/}
+                {/*<OnlineStatus/>*/}
+                {/*<AutoRedirect/>*/}
+                {/*</Card>*/}
+
+                <WindowsSize/>
+
+
 
 
 

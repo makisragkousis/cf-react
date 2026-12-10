@@ -6,6 +6,14 @@ import ArrowFunctionalComponentWithPropsType from "./components/ArrowFunctionalC
 import Card from "./components/Card.tsx";
 import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
 import UserList from "@/components/UserList.tsx";
+import CounterWithoutState from "@/components/CounterWithoutState.tsx";
+import FunctionalComponentWithState from "@/components/FunctionalComponentWithState.tsx";
+import ClassComponentWithState from "@/components/ClassComponentWithState.tsx";
+import Counter from "@/components/Counter.tsx";
+import CounterWithMoreStates from "@/components/CounterWithMoreStates.tsx";
+import CounterAdvanced from "@/components/CounterAdvanced.tsx";
+import NameChanger from "@/components/NameChanger.tsx";
+import StateWithArray from "@/components/StateWithArray.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -14,31 +22,52 @@ function App() {
         <>
             {/*<Layout>*/}
             <LayoutWithTitle pageTitle="Home Page">
-                <ClassComponent />
-                <FunctionalComponent />
-                <ArrowFunctionalComponent />
-                <ArrowFunctionalComponentWithProps title="I am an Arrow Functional Component with Props"/>
-                <ArrowFunctionalComponentWithPropsType
-                    title="I am an Arrow Functional Component with Props"
-                    description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet at commodi deserunt,
-        earum enim sit voluptatem! Ab accusantium alias aliquam aliquid architecto consectetur debitis
-        dolore dolorem dolores dolorum enim fugiat fugit illo ipsam, laborum molestiae natus necessitatibus
-        nulla odio officia officiis placeat quae quas suscipit tempora temporibus vitae voluptates!
-        Amet beatae culpa cupiditate dicta doloremque earum excepturi harum impedit incidunt ipsam iste
-        itaque, laudantium libero modi mollitia nihil, nulla placeat quasi ratione recusandae rem sapiente,
-        ut veritatis! Aliquam at atque distinctio eum eveniet hic, ipsa minima necessitatibus nulla odio
-        pariatur quam quia quos sed temporibus ut vel? Nesciunt omnis, voluptate."
-                />
-                <Card
-                    title="I am an Arrow Functional Component with Props"
-                    description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet at commodi deserunt,
-        earum enim sit voluptatem! Ab accusantium alias aliquam aliquid architecto consectetur debitis
-        dolore dolorem dolores dolorum enim fugiat fugit illo ipsam, laborum molestiae natus necessitatibus
-        nulla odio officia officiis placeat quae quas suscipit tempora temporibus vitae voluptates!"
-                >
-                    <p>This is a Component Composition</p>
+                {/*<ClassComponent />*/}
+                {/*<FunctionalComponent />*/}
+                {/*<ArrowFunctionalComponent />*/}
+                {/*<ArrowFunctionalComponentWithProps title="I am an Arrow Functional Component with Props"/>*/}
+                {/*<ArrowFunctionalComponentWithPropsType*/}
+                {/*  title="I am an Arrow Functional Component with Props"*/}
+                {/*  description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet at commodi deserunt,*/}
+                {/*earum enim sit voluptatem! Ab accusantium alias aliquam aliquid architecto consectetur debitis*/}
+                {/*dolore dolorem dolores dolorum enim fugiat fugit illo ipsam, laborum molestiae natus necessitatibus*/}
+                {/*nulla odio officia officiis placeat quae quas suscipit tempora temporibus vitae voluptates!*/}
+                {/*Amet beatae culpa cupiditate dicta doloremque earum excepturi harum impedit incidunt ipsam iste*/}
+                {/*itaque, laudantium libero modi mollitia nihil, nulla placeat quasi ratione recusandae rem sapiente,*/}
+                {/*ut veritatis! Aliquam at atque distinctio eum eveniet hic, ipsa minima necessitatibus nulla odio*/}
+                {/*pariatur quam quia quos sed temporibus ut vel? Nesciunt omnis, voluptate."*/}
+                {/*/>*/}
+                {/*<Card*/}
+                {/*  title="I am an Arrow Functional Component with Props"*/}
+                {/*  description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet at commodi deserunt,*/}
+                {/*earum enim sit voluptatem! Ab accusantium alias aliquam aliquid architecto consectetur debitis*/}
+                {/*dolore dolorem dolores dolorum enim fugiat fugit illo ipsam, laborum molestiae natus necessitatibus*/}
+                {/*nulla odio officia officiis placeat quae quas suscipit tempora temporibus vitae voluptates!"*/}
+                {/*>*/}
+                {/*  <p>This is a Component Composition</p>*/}
+                {/*</Card>*/}
+                {/*<UserList/>*/}
+
+                <Card title="">
+                    {/*<CounterWithoutState/>*/}
+                    {/*<FunctionalComponentWithState/>*/}
+                    {/*<ClassComponentWithState/>*/}
+                    {/*<Counter/>*/}
+                    {/*<CounterWithMoreStates/>*/}
+                    {/*<CounterAdvanced/>*/}
+                    {/*<NameChanger/>*/}
+                    <StateWithArray/>
                 </Card>
-                <UserList/>
+
+
+
+
+
+
+
+
+
+
             </LayoutWithTitle>
             {/*</Layout>*/}
         </>

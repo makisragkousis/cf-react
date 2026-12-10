@@ -1,0 +1,57 @@
+import {useEffect, useState} from "react";
+
+const Timer = () => {
+    const [seconds, setSeconds] = useState(0);
+    const [running, setRunning] = useState(false);
+
+    useEffect(() => {
+        if (!running) return;
+
+        const interval = setInterval(() => {
+            setSeconds((seconds) => seconds + 1);
+        }, 1000); // 1000ms -> 1s
+
+        return () => {
+            clearInterval(interval);
+        }
+
+    }, [running]);
+
+    const handlerStart = () => setRunning(true);
+    const handlerStop = () => setRunning(false);
+    const handlerReset = () => {
+        setSeconds(0);
+        setRunning(false);
+    }
+
+    return (
+        <>
+            <div className="text-center">
+                <h2 className="text-2xl mb-8">
+                    Timer: {seconds} seconds
+                </h2>
+                <div className="space-x-4">
+                    <button
+                        className="px-4 py-2 bg-green-500 text-white rounded"
+                        onClick={handlerStart}
+                    >
+                        Start
+                    </button>
+                    <button
+                        className="px-4 py-2 bg-red-500 text-white rounded"
+                        onClick={handlerStop}
+                    >
+                        Stop
+                    </button>
+                    <button
+                        className="px-4 py-2 bg-gray-500 text-white rounded"
+                        onClick={handlerReset}
+                    >
+                        Reset
+                    </button>
+                </div>
+            </div>
+        </>
+    )
+}
+export default Timer;

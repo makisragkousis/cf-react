@@ -6,8 +6,10 @@ import { zodResolver } from "@hookform/resolvers/zod";
 const formSchema = z.object({
     name: z.string().trim().min(1, {error: "Name is required"}),
     email: z
-        .email({error: "Invalid email address"})
-        .min(1, {error: "Email is required"}),
+        .string()
+        .trim()
+        .min(1, { error: "Email is required" })
+        .pipe(z.email({ error: "Invalid email address" })),
     message: z
         .string()
         .trim()
